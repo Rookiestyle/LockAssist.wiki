@@ -6,7 +6,8 @@ Working modes:
 1. Database password 
 2. Quick Unlock entry
 
-# Database password mode  
+# Options & working modes  
+## Database password mode  
 Prerequisites
 - Database masterkey contains a password
 - Option 'Remember master password' is active
@@ -16,7 +17,7 @@ You are free to use any combination of keyfile, KeyProvider plugin and Windows U
 You can define the length of the Quick Unlock key, e. g. 4 characters and whether it will be the first of the last 4 characters of your database password.
 
 
-# Quick Unlock entry  
+## Quick Unlock entry  
 If you don't want to use 'database password' mode you can decide to use 'Quick Unlock entry' instead.
 In this case your database has to contain an entry with title 'LockAssist - Quick Unlock' and this entry must not be expired.
 The Quick Unlock entry can be anywhere within your database, it does not need to be in the rootgroup.
@@ -24,7 +25,7 @@ LockAssist assists you in creating this entry.
 
 You can define the length of the Quick Unlock key, e. g. 4 characters and whether it will be the first of the last 4 characters of the Quick Unlock entry's password.
 
-# Database specific configuration  
+## Database specific configuration  
 Quick Unlock can be configured per database.  
 You can e. g. decide to always use the last 4 characters of the database' master password as Quick Unlock key and deactivate Quick Unlock for a specific database.  
 You can as well decide to not use Quick Unlock in general and activate it for a specific database only.  
