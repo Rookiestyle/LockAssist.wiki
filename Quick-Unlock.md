@@ -6,6 +6,8 @@ Working modes:
 1. Database password 
 2. Quick Unlock entry
 
+<img src="https://github.com/Rookiestyle/LockAssist/raw/master/images/LockAssist%20-%20options.png" height="50%" width="50%" alt="Quick Unlock options"></img>  
+
 # Options & working modes  
 ## Database password mode  
 Prerequisites
