@@ -31,8 +31,8 @@ E. g. when you 're editing an entry and leave your desk (you should avoid doing 
 LockAssist will not close these forms either for the very same reasons.  
 Instead, LockAssist will keep the forms open but hide its content so that noone can see anything.  
 As a general rule, every form's content will be hidden.  
-As there is no rule without exceptions, a few forms are whitelisted as they don't expose critical content.  
-These forms aree whitelisted and will not be softlocked by default:
+Since there is no rule without exceptions, a few forms are whitelisted because they don't expose critical content.  
+Following forms are whitelisted and will not be softlocked by default:
 * AboutForm: About KeePass
 * AutoTypeCtxForm: Auto-Type entry selection
 * CharPickerForm: Form shown when you use [{PICKCHARS}](https://keepass.info/%0D/help/base/placeholders.html)
@@ -66,3 +66,4 @@ SoftLock also deactivates critical items in the main menu as well as in the tool
 * Find menu
 * Database tools
 * Options (you could deactivate SoftLock here) - This applies to KeePass' tray icon as well
+* ...
