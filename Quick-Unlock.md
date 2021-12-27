@@ -22,7 +22,7 @@ You can define the length of the Quick Unlock key, e. g. 4 characters and whethe
 ## Quick Unlock entry  
 If you don't want to use 'database password' mode you can decide to use 'Quick Unlock entry' instead.
 In this case your database has to contain an entry with title 'LockAssist - Quick Unlock' and this entry must not be expired.
-The Quick Unlock entry can be anywhere within your database, it does not need to be in the rootgroup.
+The Quick Unlock entry does not need to be in the rootgroup but can be located in any group. Only requirement is that searching for this group is active which is the case by default.
 LockAssist assists you in creating this entry.
 
 You can define the length of the Quick Unlock key, e. g. 4 characters and whether it will be the first of the last 4 characters of the Quick Unlock entry's password.
