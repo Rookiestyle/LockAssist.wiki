@@ -51,7 +51,7 @@ E. g. to exclude two forms named *MySpecialForm* and *MyOtherSpecialForm*, the e
 ~~~
 <Item>
   <Key>LockAssist.SoftlockMode.ExcludeForms</Key>
-  <Value>MySpecialForm,MyOtherSpecialForm/Value>
+  <Value>MySpecialForm,MyOtherSpecialForm</Value>
 </Item>
 ~~~
 
@@ -60,7 +60,7 @@ E. g. to remove the *About KeePass* from the whitelist, the entry needs to be co
 ~~~
 <Item>
   <Key>LockAssist.SoftlockMode.ExcludeForms</Key>
-  <Value>-AboutForm,MySpecialForm,MyOtherSpecialForm/Value>
+  <Value>-AboutForm,MySpecialForm,MyOtherSpecialForm</Value>
 </Item>
 ~~~
 
