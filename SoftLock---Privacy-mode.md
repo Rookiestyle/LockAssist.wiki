@@ -46,7 +46,7 @@ Following forms are whitelisted and will not be softlocked by default:
 
 
 You can define which forms are whitelisted by changing KeePass' configuration file.  
-Search for an entry named *LockAssist.SoftlockMode.ExcludeForms* and replace the prefilled value with the full-specified name of the form.
+Search for an entry named *LockAssist.SoftlockExcludeForms* and replace the prefilled value with the full-specified name of the form.
 E. g. to exclude two forms named *MySpecialForm* and *MyOtherSpecialForm*, the entry needs to be configured as follows:
 ~~~
 <Item>
