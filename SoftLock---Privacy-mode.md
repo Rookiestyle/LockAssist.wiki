@@ -50,7 +50,7 @@ Search for an entry named *LockAssist.SoftlockExcludeForms* and replace the pref
 E. g. to exclude two forms named *MySpecialForm* and *MyOtherSpecialForm*, the entry needs to be configured as follows:
 ~~~
 <Item>
-  <Key>LockAssist.SoftlockMode.ExcludeForms</Key>
+  <Key>LockAssist.SoftlockExcludeForms</Key>
   <Value>MySpecialForm,MyOtherSpecialForm</Value>
 </Item>
 ~~~
@@ -59,7 +59,7 @@ To remove one of the whitelisted forms, add the form name in the format *-&lt;fo
 E. g. to remove the *About KeePass* from the whitelist, the entry needs to be configured as follows:  
 ~~~
 <Item>
-  <Key>LockAssist.SoftlockMode.ExcludeForms</Key>
+  <Key>LockAssist.SoftlockExcludeForms</Key>
   <Value>-AboutForm,MySpecialForm,MyOtherSpecialForm</Value>
 </Item>
 ~~~
